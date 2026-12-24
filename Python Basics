@@ -1,0 +1,160 @@
+Python Basics – Complete Beginner Documentation
+1. Introduction to Python
+Python is a high-level, interpreted, general-purpose programming language. It is easy to learn and widely used in software development.
+
+3. First Python Program
+print("Hello, World!")
+Output:
+Hello, World!
+The print() function displays output on the screen.
+4. Variables
+Variables are used to store data.
+name = "Shiva"
+age = 24
+salary = 13000
+is_employee = True
+
+print(name)
+print(age)
+print(salary)
+print(is_employee)
+Output:
+Shivar
+24
+13000
+True
+
+
+5. Data Types
+Python has several built-in data types.
+There are 
+1.	interger  is numbers
+a=10
+print(type(a))
+ouput:
+integer
+
+ float is a decimal points in numbers
+ a=10.5
+print(type(a))
+ouput:
+float
+
+ Boolean are true or false and yes or no
+ a=true
+print(type(a))
+ouput:
+               boolean
+string is used in the words or sentence which are in double question 
+ a=”shiva”
+print(type(a))
+ouput:
+string
+
+ list is collection of elements, its is mutable and ordered
+a=[ 10,20,30]
+ Dict is store the keyvalue pair
+A={“name”=”shiva”,”age”=24
+,tuple collection of elements, its is immutable and ordered
+A=(10,20,30)
+
+,set unorderd collection elements
+{10,20,30}
+
+6. Operators
+Operators perform operations on variables and values.
+Arithmetic Operators
+a = 10
+b = 5
+
+print(a + b)  # Addition
+print(a - b)  # Subtraction
+print(a * b)  # Multiplication
+print(a / b)  # Division
+print(a % b)  # Modulus
+print(a ** b) # Power
+output
+15
+5
+50
+2
+0
+10000
+
+
+
+
+
+
+Comparison Operators
+print(10 == 10)
+print(10 != 5)
+print(10 > 5)
+print(10 < 5)
+Logical Operators
+a = 10
+b = 5
+
+print(a > 5 and b < 10)
+print(a > 15 or b < 10)
+print(not(a > 5))
+7. Conditional Statements
+Conditional statements execute code based on conditions.
+age = 20
+
+if age >= 18:
+    print("Eligible to vote")
+else:
+    print("Not eligible to vote")
+output
+Eligible to vote
+
+
+
+
+
+If-Elif-Else Example
+marks = 75
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 70:
+    print("Grade B")
+else:
+    print("Grade C")
+output:
+Grade B
+Loops
+Loops are used to execute a block of code repeatedly.
+For Loop
+For loop is iterate its number
+Programs:
+product = 1
+a= int(input("Enter a number : " ))
+count = 1
+while (count<=a):
+    product*=count
+    count+=1
+print(product)
+
+
+
+
+
+# create a while loop that asks the user to guess a sceret number and 
+# countinues until the correct number
+secret_number= 7
+guess = 0
+while (guess!=secret_number):
+    guess=int(input("enter the number: "))
+    if guess==secret_number:
+        print("You guessed correct number")
+    else:
+        print("you guessed wrong")
+    print("Game over")
+
+Fabonoci series:
+
+
+
+
